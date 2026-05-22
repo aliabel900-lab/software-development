@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ali Abel | Full Stack Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-code"></i> ALI ABEL
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" onclick="scrollToSection('home')">Home</a></li>
+                <li><a href="#about" onclick="scrollToSection('about')">About</a></li>
+                <li><a href="#skills" onclick="scrollToSection('skills')">Skills</a></li>
+                <li><a href="#projects" onclick="scrollToSection('projects')">Projects</a></li>
+                <li><a href="#contact" onclick="scrollToSection('contact')">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-subtitle">Welcome to my portfolio</p>
+                <h1>I'm Ali Abel</h1>
+                <p class="hero-title">Full Stack Developer</p>
+                <p class="hero-description">Crafting elegant, responsive web solutions with modern technologies. Specialized in creating scalable applications that drive business growth.</p>
+                <div class="hero-buttons">
+                    <button class="cta-button primary" onclick="scrollToSection('contact')">Get In Touch</button>
+                    <button class="cta-button secondary" onclick="scrollToSection('projects')">View My Work</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/profile.jpg" alt="Ali Abel - Profile">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate full stack developer with extensive experience building robust web applications. I specialize in creating responsive, user-friendly interfaces combined with powerful backend solutions that scale.</p>
+                    
+                    <p>My journey in web development has taken me through various challenging projects where I've honed my skills in problem-solving and delivering high-quality, maintainable code that exceeds expectations.</p>
+                    
+                    <p>When I'm not coding, you'll find me exploring emerging technologies, contributing to open-source projects, or mentoring fellow developers in the community.</p>
+
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">30+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/profile.jpg" alt="Ali Abel">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2>Skills & Expertise</h2>
+            <div class="skills-grid">
+                <!-- Rendered dynamically from API -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+<section id="projects">
+    <div class="container">
+        <div class="section-header">
+            <h2>Featured Projects</h2>
+            <p class="section-subtitle">
+                A collection of systems and web applications built with modern technologies.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- Project Card 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src='images/project.jpeg' alt="Barber Shop Management System">
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">Management System</span>
+
+                    <h3>Barber Shop Management System</h3>
+
+                    <p>
+                        A complete barber shop system for managing bookings,
+                        customers, payments, employees, and sales reports.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a href="#" class="btn-primary">Live Demo</a>
+                        <a href="#" class="btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 2 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/library.jpeg" alt="Library Management System">
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">School System</span>
+
+                    <h3>Library Management System</h3>
+
+                    <p>
+                        Digital platform for managing books, students,
+                        borrowing records, fines, and reporting.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>PHP</span>
+                        <span>Bootstrap</span>
+                        <span>MySQL</span>
+                        <span>AJAX</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a href="#" class="btn-primary">Live Demo</a>
+                        <a href="#" class="btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project Card 3 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="images/system.jpeg" alt="Business Website">
+                </div>
+
+                <div class="project-content">
+                    <span class="project-category">Web Design</span>
+
+                    <h3>Modern Business Website</h3>
+
+                    <p>
+                        Responsive company website with smooth animations,
+                        contact forms, service sections, and SEO optimization.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                    </div>
+
+                    <div class="project-buttons">
+                        <a href="#" class="btn-primary">Live Demo</a>
+                        <a href="#" class="btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <div class="container">
+
+        <div class="section-header">
+            <span class="section-tag">CONTACT</span>
+            <h2>Let's Work Together</h2>
+            <p class="section-subtitle">
+                Have a project idea, business website, or management system in mind?
+                Feel free to reach out — I'm available for freelance work and collaborations.
+            </p>
+        </div>
+
+        <div class="contact-wrapper">
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+
+                <div class="info-box">
+                    <div class="info-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+
+                    <div class="info-text">
+                        <h3>Phone Number</h3>
+                        <p>0706332477</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+
+                    <div class="info-text">
+                        <h3>Email Address</h3>
+                        <p>aliabel900@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+
+                    <div class="info-text">
+                        <h3>Location</h3>
+                        <p>Nairobi, Kenya • Available Worldwide</p>
+                    </div>
+                </div>
+
+                <div class="contact-socials">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-container">
+
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+
+                    <h3>Send Me a Message</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="Project subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Ali Abel</h4>
+                <p>Full Stack Developer crafting amazing web experiences</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect With Me</h4>
+                <div class="social-links">
+                    <a href="https://github.com" title="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" title="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com" title="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="mailto:aliabel900@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ali Abel. All rights reserved. | Designed & Developed with <i class="fas fa-heart"></i> by myself</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
